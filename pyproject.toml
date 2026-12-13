@@ -1,0 +1,28 @@
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "frappe_backup_verifier"
+authors = [
+    { name = "MaxFuzion Custom Solutions", email = "hello@maxfuzion.com" }
+]
+description = "Read-only Backup Integrity, Encryption Key, Off-Site Sync & RPO Scorecard for Frappe & ERPNext v15/v16."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { file = "LICENSE" }
+dynamic = ["version"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://maxfuzion.com/tools/backup-verifier"
+Documentation = "https://github.com/maxfuzion/frappe-backup-verifier#readme"
+Repository = "https://github.com/maxfuzion/frappe-backup-verifier"
+Issues = "https://github.com/maxfuzion/frappe-backup-verifier/issues"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<17.0.0"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
